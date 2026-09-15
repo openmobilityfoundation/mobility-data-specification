@@ -41,7 +41,7 @@ As with all MDS definitions, they should be described in a way that maximizes th
 | `reservation_start`       | Reservation started                                                                             |
 | `reservation_stop`        | Reservation stopped temporarily. If at the end of a trip, the time between `reserved` and `stopped` States is the customer wait time. |
 | `service_end`             | End of service                                                                                  |
-| `system_start`            | Start of service                                                                                |
+| `service_start`           | Start of service                                                                                |
 | `system_resume`           | Resume system operations, e.g. start of day                                                     |
 | `system_suspend`          | Suspend system operations, e.g. end of day                                                      |
 | `trip_cancel`             | Cancel trip - trip is ended by anyone for some reason, either before or after motion starts (note: use more specific cancellation event types when possible) |
